@@ -1,6 +1,7 @@
 # GXPoints 2.0
 
-![gxpoints](https://github.com/user-attachments/assets/5259777c-db72-4453-93f8-892140750306)
+<img width="358" height="144" alt="gxpoints" src="https://github.com/user-attachments/assets/f09c566d-316a-419b-8e22-a7ba792765df" />
+
 
 Check out GXPoints 2.0!
 
