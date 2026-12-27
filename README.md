@@ -1,3 +1,13 @@
+# GXPoints 2.0
+
+![gxpoints](https://github.com/user-attachments/assets/5259777c-db72-4453-93f8-892140750306)
+
+Check out GXPoints 2.0!
+
+https://graveyard420woo.com/GXPoints/
+
+---
+1.0 always still available below.
 # GXPoints
 
 ![gxpoints](https://github.com/user-attachments/assets/5259777c-db72-4453-93f8-892140750306)
